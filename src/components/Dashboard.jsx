@@ -39,7 +39,10 @@ export function Footer({ onReset }) {
   return (
     <footer className="foot">
       <div className="wrap row">
-        <span>ZAMNIRA 2026 &middot; Loyola College, Chennai</span>
+        <div className="foot-id">
+          <span>ZAMNIRA 2026 &middot; Loyola College, Chennai</span>
+          <span className="credit">Developed by <b>Linkeshwar Ku</b></span>
+        </div>
         {onReset && (
           <span className="org">Organiser controls
             <button className="btn ghost-light" onClick={onReset}>Reset Event</button>
